@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finance App</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login" class="center">
+<h1>💰 Finance App</h1>
+<input id="user" placeholder="Usuário">
+<input id="pass" type="password" placeholder="Senha">
+<button onclick="login()">Entrar</button>
+</div>
+
+<!-- APP -->
+<div id="app">
+
+<header>
+<h2>Dashboard</h2>
+<button onclick="logout()">Sair</button>
+</header>
+
+<div class="cards">
+<div class="card">
+<h3>Total gasto</h3>
+<p id="total">R$ 0</p>
+</div>
+
+<div class="card">
+<h3>Contas</h3>
+<p id="quantidade">0</p>
+</div>
+</div>
+
+<canvas id="grafico"></canvas>
+
+<h3>Adicionar gasto</h3>
+
+<div class="add">
+<input id="nome" placeholder="Descrição">
+<input id="valor" type="number" placeholder="Valor">
+<input id="data" type="date">
+<button onclick="addGasto()">Adicionar</button>
+</div>
+
+<h3>Histórico</h3>
+<ul id="lista"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
